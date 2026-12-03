@@ -1,0 +1,2 @@
+# Week 1 dependencies. Use the exact versions your instructor specifies if they differ.
+pytest>=8.0
